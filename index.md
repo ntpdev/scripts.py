@@ -9,7 +9,7 @@
 - [Index ETF](https://stockcharts.com/freecharts/candleglance.html?SPY,QQQ,DIA,SPSM,TLT,JNK,GLD,XLK,XLY,XLF,$USDJPY,$EURUSD)
 - [Volatilty & Breadth](https://stockcharts.com/freecharts/candleglance.html?$VIX,$MOVE,$NYMO,$SPXA50R,$UST2Y,$UST10Y,$USD,$CRB,$BTCUSD,GLD,$SPX,$NDX)
 - [Fool large small cap](bigcf.html) **broken**
-- [SPY with 5% dd](https://schrts.co/REPfqVMJ)
+- [SPY with 5% dd](https://schrts.co/NmDrAUun)
 - [QQQ with 10% dd](https://schrts.co/cyPVkCQs)
 - [AAII bull bear](https://schrts.co/kfTVkXkg)
 - [SPY 15m 5d sma](https://www.barchart.com/etfs-funds/quotes/SPY/technical-chart?plot=CANDLE&volume=total&data=I:15&density=M60&pricesOn=0&asPctChange=0&logscale=0&im=15&indicators=SMA(130);DASH(472.16,wk)&sym=SPY&grid=1&height=375&studyheight=100)
